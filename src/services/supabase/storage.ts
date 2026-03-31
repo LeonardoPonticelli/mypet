@@ -16,7 +16,18 @@ export const uploadBase64File = async ({ bucket, path, base64, contentType }: Up
     .from(bucketName)
     .upload(path, decode(base64), { contentType, upsert: true });
 
-  if (error) throw error;
+  if (error) {
+    const message = error.message.toLowerCase();
+    if (
+      message.includes("row level security") ||
+      message.includes("row-level security") ||
+      message.includes("permission")
+    ) {
+      throw new Error("O bucket de arquivos ainda nao permite esse upload. Aplique as migrations mais recentes do Supabase e tente novamente.");
+    }
+
+    throw error;
+  }
 
   const { data: publicUrlData } = supabase.storage.from(bucketName).getPublicUrl(data.path);
   return publicUrlData.publicUrl;
