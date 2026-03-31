@@ -14,7 +14,7 @@ export const PetCard = ({ pet }: PetCardProps) => (
     <View style={styles.overlay}>
       <Text style={styles.name}>{pet.name}</Text>
       <Text style={styles.meta}>
-        {pet.breed ?? "Raca nao informada"} • {formatAgeLabel(pet.age_months)}
+        {pet.breed ?? "Raça nao informada"} • {formatAgeLabel(pet.age_months)}
       </Text>
       <Text style={styles.meta}>
         {pet.color ?? "Cor nao informada"} • {formatWeight(pet.weight_kg)} • {pet.size}

@@ -39,6 +39,7 @@ export const mockFeedPosts: FeedPost[] = [
       id: "user-1",
       name: "Marina",
       username: "marina.petlover",
+      avatar_url: "https://images.unsplash.com/photo-1494790108377-be9c29b29330",
     },
     media: [
       {

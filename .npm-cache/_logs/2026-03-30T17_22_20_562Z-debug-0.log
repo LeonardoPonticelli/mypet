@@ -1,0 +1,105 @@
+0 verbose cli C:\Program Files\nodejs\node.exe C:\Program Files\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@11.11.0
+2 info using node@v24.14.1
+3 silly config load:file:C:\Program Files\nodejs\node_modules\npm\npmrc
+4 silly config load:file:C:\Users\banmi\OneDrive\Área de Trabalho\ProjetoPetShop\.npmrc
+5 silly config load:file:C:\Users\banmi\.npmrc
+6 silly config load:file:C:\Users\banmi\AppData\Roaming\npm\etc\npmrc
+7 verbose title npm pack municipios-br
+8 verbose argv "pack" "municipios-br" "--cache" ".npm-cache"
+9 verbose logfile logs-max:10 dir:C:\Users\banmi\OneDrive\Área de Trabalho\ProjetoPetShop\.npm-cache\_logs\2026-03-30T17_22_20_562Z-
+10 verbose logfile C:\Users\banmi\OneDrive\Área de Trabalho\ProjetoPetShop\.npm-cache\_logs\2026-03-30T17_22_20_562Z-debug-0.log
+11 silly logfile done cleaning log files
+12 http fetch GET 200 https://registry.npmjs.org/municipios-br 346ms (cache miss)
+13 http cache https://registry.npmjs.org/municipios-br 4ms (cache hit)
+14 http cache https://registry.npmjs.org/municipios-br/-/municipios-br-3.2.1.tgz 0ms (cache hit)
+15 silly tarball no local data for https://registry.npmjs.org/municipios-br/-/municipios-br-3.2.1.tgz. Extracting by manifest.
+16 http fetch GET 200 https://registry.npmjs.org/municipios-br/-/municipios-br-3.2.1.tgz 4588ms (cache miss)
+17 notice
+18 notice package: municipios-br@3.2.1
+19 notice Tarball Contents
+20 notice 7.0kB LICENSE
+20 notice 13.6kB README.md
+20 notice 383.9MB database/municipios-br.sqlite
+20 notice 581B lib/ceps/ceps.d.ts
+20 notice 615B lib/ceps/ceps.d.ts.map
+20 notice 2.3kB lib/ceps/ceps.js
+20 notice 2.0kB lib/ceps/ceps.js.map
+20 notice 310B lib/ceps/data.d.ts
+20 notice 332B lib/ceps/data.d.ts.map
+20 notice 750B lib/ceps/data.js
+20 notice 566B lib/ceps/data.js.map
+20 notice 412B lib/ceps/index.d.ts
+20 notice 454B lib/ceps/index.d.ts.map
+20 notice 1.9kB lib/ceps/index.js
+20 notice 448B lib/ceps/index.js.map
+20 notice 494B lib/ceps/sqlite.d.ts
+20 notice 559B lib/ceps/sqlite.d.ts.map
+20 notice 4.5kB lib/ceps/sqlite.js
+20 notice 2.4kB lib/ceps/sqlite.js.map
+20 notice 526B lib/ceps/sync.d.ts
+20 notice 308B lib/ceps/sync.d.ts.map
+20 notice 10.1kB lib/ceps/sync.js
+20 notice 7.3kB lib/ceps/sync.js.map
+20 notice 1.3kB lib/ceps/types.d.ts
+20 notice 1.3kB lib/ceps/types.d.ts.map
+20 notice 269B lib/ceps/types.generated.d.ts
+20 notice 406B lib/ceps/types.generated.d.ts.map
+20 notice 184B lib/ceps/types.generated.js
+20 notice 142B lib/ceps/types.generated.js.map
+20 notice 110B lib/ceps/types.js
+20 notice 110B lib/ceps/types.js.map
+20 notice 920B lib/constants.d.ts
+20 notice 746B lib/constants.d.ts.map
+20 notice 4.4kB lib/constants.js
+20 notice 5.4kB lib/constants.js.map
+20 notice 684B lib/data.d.ts
+20 notice 642B lib/data.d.ts.map
+20 notice 2.6kB lib/data.generated.d.ts
+20 notice 2.7kB lib/data.generated.d.ts.map
+20 notice 5.5kB lib/data.generated.js
+20 notice 5.5kB lib/data.generated.js.map
+20 notice 2.5kB lib/data.js
+20 notice 2.2kB lib/data.js.map
+20 notice 204B lib/db.d.ts
+20 notice 215B lib/db.d.ts.map
+20 notice 2.0kB lib/db.js
+20 notice 671B lib/db.js.map
+20 notice 302.3kB lib/flag-mapping.json
+20 notice 2.1kB lib/flags.d.ts
+20 notice 680B lib/flags.d.ts.map
+20 notice 3.0kB lib/flags.js
+20 notice 1.5kB lib/flags.js.map
+20 notice 612B lib/index.d.ts
+20 notice 620B lib/index.d.ts.map
+20 notice 3.1kB lib/index.js
+20 notice 636B lib/index.js.map
+20 notice 1.2kB lib/municipios.d.ts
+20 notice 487B lib/municipios.d.ts.map
+20 notice 1.9kB lib/municipios.js
+20 notice 1.2kB lib/municipios.js.map
+20 notice 3.2kB lib/types.d.ts
+20 notice 3.3kB lib/types.d.ts.map
+20 notice 174B lib/types.js
+20 notice 114B lib/types.js.map
+20 notice 790B lib/types.manual.d.ts
+20 notice 851B lib/types.manual.d.ts.map
+20 notice 117B lib/types.manual.js
+20 notice 116B lib/types.manual.js.map
+20 notice 1.7kB package.json
+21 notice Tarball Details
+22 notice name: municipios-br
+23 notice version: 3.2.1
+24 notice filename: municipios-br-3.2.1.tgz
+25 notice package size: 88.4 MB
+26 notice unpacked size: 384.4 MB
+27 notice shasum: 13354080690aaab83ed17bd9042b5cf0149c0ef3
+28 notice integrity: sha512-wA3M7A9Ffqbfn[...]6Y063MYSAl3Ng==
+29 notice total files: 69
+30 notice
+31 verbose cwd C:\Users\banmi\OneDrive\Área de Trabalho\ProjetoPetShop
+32 verbose os Windows_NT 10.0.26200
+33 verbose node v24.14.1
+34 verbose npm  v11.11.0
+35 verbose exit 0
+36 info ok

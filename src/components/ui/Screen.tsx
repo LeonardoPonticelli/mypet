@@ -1,6 +1,6 @@
 import { PropsWithChildren } from "react";
 import { KeyboardAvoidingView, Platform, ScrollView, StyleSheet, View } from "react-native";
-import { SafeAreaView } from "react-native-safe-area-context";
+import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { colors, spacing } from "@/constants/theme";
 
 type ScreenProps = PropsWithChildren<{
@@ -8,21 +8,42 @@ type ScreenProps = PropsWithChildren<{
 }>;
 
 export const Screen = ({ children, scrollable = false }: ScreenProps) => {
+  const insets = useSafeAreaInsets();
   const content = scrollable ? (
-    <ScrollView contentContainerStyle={styles.scrollContent}>{children}</ScrollView>
+    <ScrollView
+      contentContainerStyle={[
+        styles.scrollContent,
+        {
+          paddingTop: spacing.lg + insets.top,
+          paddingBottom: spacing.lg + insets.bottom,
+        },
+      ]}
+    >
+      {children}
+    </ScrollView>
   ) : (
-    <View style={styles.content}>{children}</View>
+    <View
+      style={[
+        styles.content,
+        {
+          paddingTop: spacing.lg + insets.top,
+          paddingBottom: spacing.lg + insets.bottom,
+        },
+      ]}
+    >
+      {children}
+    </View>
   );
 
   return (
-    <SafeAreaView style={styles.safeArea} edges={["top"]}>
+    <View style={styles.safeArea}>
       <KeyboardAvoidingView
         style={styles.flex}
         behavior={Platform.OS === "ios" ? "padding" : undefined}
       >
         {content}
       </KeyboardAvoidingView>
-    </SafeAreaView>
+    </View>
   );
 };
 
@@ -39,7 +60,7 @@ const styles = StyleSheet.create({
     padding: spacing.lg,
   },
   scrollContent: {
-    padding: spacing.lg,
+    paddingHorizontal: spacing.lg,
     gap: spacing.lg,
   },
 });

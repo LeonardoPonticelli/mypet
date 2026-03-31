@@ -9,15 +9,9 @@ export const commentSchema = z.object({
 });
 
 export const finderFiltersSchema = z.object({
-  breed: z.string().optional().or(z.literal("")),
-  color: z.string().optional().or(z.literal("")),
-  minWeight: z.coerce.number().min(0).max(120).optional(),
-  maxWeight: z.coerce.number().min(0).max(120).optional(),
-  minAge: z.coerce.number().min(0).max(360).optional(),
-  maxAge: z.coerce.number().min(0).max(360).optional(),
-  size: z.enum(["small", "medium", "large"]).optional(),
   sex: z.enum(["male", "female"]).optional(),
-  city: z.string().optional().or(z.literal("")),
+  intent: z.enum(["companionship", "adoption"]),
+  maxDistanceKm: z.coerce.number().min(1).max(500).optional(),
 });
 
 export const messageRequestSchema = z.object({
@@ -26,4 +20,8 @@ export const messageRequestSchema = z.object({
 
 export const messageSchema = z.object({
   body: z.string().min(1, "Digite uma mensagem.").max(1000),
+});
+
+export const createCommentReactionSchema = z.object({
+  emoji: z.enum(["happy", "sad", "heart", "cry"]),
 });

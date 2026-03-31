@@ -31,7 +31,17 @@ export default function RegisterScreen() {
 
   const onSubmit = handleSubmit(async ({ confirmPassword: _confirmPassword, ...values }) => {
     try {
-      await signUp.mutateAsync(values);
+      const result = await signUp.mutateAsync(values);
+
+      if (!result?.session) {
+        Alert.alert(
+          "Conta criada",
+          "Sua conta foi criada. Se o Supabase pedir confirmacao de e-mail, confirme e depois faca login para continuar.",
+        );
+        router.replace("/(public)/login");
+        return;
+      }
+
       router.replace("/(protected)/pets/setup");
     } catch (error) {
       Alert.alert("Erro ao criar conta", error instanceof Error ? error.message : "Tente novamente.");

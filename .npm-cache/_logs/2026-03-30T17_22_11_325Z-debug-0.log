@@ -1,0 +1,117 @@
+0 verbose cli C:\Program Files\nodejs\node.exe C:\Program Files\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@11.11.0
+2 info using node@v24.14.1
+3 silly config load:file:C:\Program Files\nodejs\node_modules\npm\npmrc
+4 silly config load:file:C:\Users\banmi\OneDrive\Área de Trabalho\ProjetoPetShop\.npmrc
+5 silly config load:file:C:\Users\banmi\.npmrc
+6 silly config load:file:C:\Users\banmi\AppData\Roaming\npm\etc\npmrc
+7 verbose title npm view municipios-br
+8 verbose argv "view" "municipios-br" "--json" "--cache" ".npm-cache"
+9 verbose logfile logs-max:10 dir:C:\Users\banmi\OneDrive\Área de Trabalho\ProjetoPetShop\.npm-cache\_logs\2026-03-30T17_22_11_325Z-
+10 verbose logfile C:\Users\banmi\OneDrive\Área de Trabalho\ProjetoPetShop\.npm-cache\_logs\2026-03-30T17_22_11_325Z-debug-0.log
+11 silly logfile done cleaning log files
+12 http fetch GET 200 https://registry.npmjs.org/npm 82ms
+13 http fetch GET 200 https://registry.npmjs.org/municipios-br 356ms (cache miss)
+14 silly view {
+14 silly view   '3.2.1': {
+14 silly view     _id: 'municipios-br@3.2.1',
+14 silly view     _rev: '8-46b3826808d2ef5962aabf4f078f7970',
+14 silly view     name: 'municipios-br',
+14 silly view     'dist-tags': { latest: '3.2.1' },
+14 silly view     versions: [
+14 silly view       '1.0.0', '2.0.0',
+14 silly view       '2.1.0', '2.2.0',
+14 silly view       '3.0.0', '3.1.0',
+14 silly view       '3.2.0', '3.2.1'
+14 silly view     ],
+14 silly view     time: {
+14 silly view       created: '2026-02-28T06:52:24.228Z',
+14 silly view       modified: '2026-03-02T02:43:18.208Z',
+14 silly view       '1.0.0': '2026-02-28T06:52:24.505Z',
+14 silly view       '2.0.0': '2026-03-01T04:16:46.428Z',
+14 silly view       '2.1.0': '2026-03-01T05:02:14.992Z',
+14 silly view       '2.2.0': '2026-03-01T05:13:24.640Z',
+14 silly view       '3.0.0': '2026-03-01T05:41:41.359Z',
+14 silly view       '3.1.0': '2026-03-01T20:19:01.176Z',
+14 silly view       '3.2.0': '2026-03-01T20:33:41.919Z',
+14 silly view       '3.2.1': '2026-03-02T02:43:18.083Z'
+14 silly view     },
+14 silly view     bugs: {
+14 silly view       url: 'https://github.com/nataliasm23/icones-bandeiras-br-uf/issues'
+14 silly view     },
+14 silly view     author: { name: 'Natalia Mesquita' },
+14 silly view     license: 'MIT',
+14 silly view     homepage: 'https://github.com/nataliasm23/icones-bandeiras-br-uf#readme',
+14 silly view     keywords: [
+14 silly view       'brazil',     'brasil',
+14 silly view       'bandeiras',  'flags',
+14 silly view       'municipios', 'municipalities',
+14 silly view       'icons',      'svg',
+14 silly view       'png',        'ibge',
+14 silly view       'cep',        'postal-code',
+14 silly view       'enderecos',  'addresses'
+14 silly view     ],
+14 silly view     repository: {
+14 silly view       type: 'git',
+14 silly view       url: 'git+https://github.com/nataliasm23/icones-bandeiras-br-uf.git'
+14 silly view     },
+14 silly view     description: 'Brazilian municipality database with flags, CEPs, geolocation, DDD — TypeScript API',
+14 silly view     maintainers: [ [Object] ],
+14 silly view     readmeFilename: 'README.md',
+14 silly view     version: '3.2.1',
+14 silly view     main: 'lib/index.js',
+14 silly view     types: 'lib/index.d.ts',
+14 silly view     exports: {
+14 silly view       '.': [Object],
+14 silly view       './ceps': [Object],
+14 silly view       './ceps/sqlite': [Object],
+14 silly view       './constants': [Object],
+14 silly view       './dist/*': './dist/*',
+14 silly view       './flag-mapping.json': './lib/flag-mapping.json'
+14 silly view     },
+14 silly view     scripts: {
+14 silly view       generate: 'python3 scripts/generate-schema.py',
+14 silly view       'generate:verify': 'python3 scripts/generate-schema.py --verify',
+14 silly view       build: 'tsc && node scripts/generate-flag-mapping.mjs',
+14 silly view       clean: 'rm -rf lib'
+14 silly view     },
+14 silly view     dependencies: { 'better-sqlite3': '^12.6.2' },
+14 silly view     devDependencies: {
+14 silly view       '@types/better-sqlite3': '^7.6.0',
+14 silly view       '@types/node': '^20.0.0',
+14 silly view       typescript: '^5.7.0'
+14 silly view     },
+14 silly view     gitHead: '53fac312488661a692337d88b73fa4e469c6b0ea',
+14 silly view     _nodeVersion: '25.6.1',
+14 silly view     _npmVersion: '11.9.0',
+14 silly view     dist: {
+14 silly view       integrity: 'sha512-wA3M7A9FfqbfniAImTtt8Qt/tQeK1bMbeoBjpXpno3OLloYSxzQPp6tR6ZaMKD57mRLWTYREP6Y063MYSAl3Ng==',
+14 silly view       shasum: '13354080690aaab83ed17bd9042b5cf0149c0ef3',
+14 silly view       tarball: 'https://registry.npmjs.org/municipios-br/-/municipios-br-3.2.1.tgz',
+14 silly view       fileCount: 69,
+14 silly view       unpackedSize: 384374947,
+14 silly view       signatures: [Array]
+14 silly view     },
+14 silly view     _npmUser: {
+14 silly view       name: 'nmesquita23',
+14 silly view       email: 'nmesquita@datatechsolutions.com.br'
+14 silly view     },
+14 silly view     directories: {},
+14 silly view     _npmOperationalInternal: {
+14 silly view       host: 's3://npm-registry-packages-npm-production',
+14 silly view       tmp: 'tmp/municipios-br_3.2.1_1772419395866_0.8741178938497767'
+14 silly view     },
+14 silly view     _hasShrinkwrap: false
+14 silly view   }
+14 silly view }
+15 verbose cwd C:\Users\banmi\OneDrive\Área de Trabalho\ProjetoPetShop
+16 verbose os Windows_NT 10.0.26200
+17 verbose node v24.14.1
+18 verbose npm  v11.11.0
+19 notice
+19 notice New minor version of npm available! 11.11.0 -> 11.12.1
+19 notice Changelog: https://github.com/npm/cli/releases/tag/v11.12.1
+19 notice To update run: npm install -g npm@11.12.1
+19 notice  { force: true, Symbol(proc-log.meta): true }
+20 verbose exit 0
+21 info ok
